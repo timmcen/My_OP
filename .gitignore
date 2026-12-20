@@ -1,0 +1,21 @@
+# Локальные конфиги и секреты
+ai_config.json
+.env
+.env.*
+
+# Кэш и служебные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Автоматические резервные копии редактора
+.backups/
+
+# Логи и временные файлы
+*.log
+*.tmp
+server_url.txt
+.DS_Store
+Thumbs.db
